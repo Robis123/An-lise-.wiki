@@ -33,6 +33,8 @@ Com a utilização do brainly, qualquer pessoa pode ter sua dúvida em certa ár
 
 ## Área/nicho:
 
+A área explorada pelo brainly é a de educação em geral, qualquer pessoa que esteja procurando uma resposta para uma dúvida acadêmica pode usar o brainly para responde-la, consequentemente o nicho majoritário que usa esse site é os acadêmicos, concurseiros, alunos 
+
 
 
 
