@@ -7,5 +7,4 @@ Na parte inicial já do site tem uma aba de "Qual a sua pergunta?", onde já pod
 sobre determinadas matérias também é possível, já que na mesma aba principal tem várias matérias que após selecionar uma, abre uma gama 
 de perguntas e respostas.
 
-## O principal objetivo do site é tirar duvidas de questões do ensino médio, ensino fundamental 1 e 2, mas não anula que tenha questões de ensino superior
-no site mesmo que esse não seja o foco do próprio. A função de respostas infelizmente não pode ser acessado pelos free users, já que o site conta com uma assinatura premium. Mas existe um jeito de ver as respostas de jeito grátis apenas desativando o java script da aba e o "borrão" da resposta desaparece.
+## O principal objetivo do site é tirar duvidas de questões do ensino médio, ensino fundamental 1 e 2, mas não anula que tenha questões de ensino superior mesmo que esse não seja o foco do próprio. A função de respostas infelizmente não pode ser acessado pelos free users, já que o site conta com uma assinatura premium. Mas existe um jeito de ver as respostas de jeito grátis apenas desativando o java script da aba e o "borrão" da resposta desaparece.
