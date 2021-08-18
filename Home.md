@@ -3,7 +3,13 @@
 
 Visão geral:
 
-Logo na página inicial, já é apresentado ao usuário qual é o maior objetivo do site, junto com a NavBar bem condensada com 3 funcionalidades, sendo uma delas talvez o maior objetivo do site, que é "Faça uma pergunta". Na parte de baixo é visível uma listagem dinâmica com várias disciplinas, para o usuário que já quer pular logo para o que realmente deseja, que pode ser o fórum de perguntas e respostas daquela matéria em específico, 
+Logo na página inicial, já é apresentado ao usuário qual é o maior objetivo do site, junto com a NavBar bem condensada com 3 funcionalidades, sendo uma delas talvez o maior objetivo do site, que é "Faça uma pergunta". Na parte de baixo do screenshot é visível uma listagem dinâmica com várias disciplinas, para o usuário que já quer pular logo para o que realmente deseja, que pode ser o fórum de perguntas e respostas daquela matéria em específico. Mais em baixo ainda aparecem feedbacks de usuários do site, mais uma explicação da função do site e o footer.
+
+A interação é bem fácil de se entender, com o site tentando manter as informações o mais condensado possível com uma visualização dinâmica, tanto na página inicial quanto no fórum de perguntas e respostas, que possui a mesma NavBar condensada porém com funcionalidades em diferentes lugares junto com a barra de pesquisas de perguntas com um placeholder bem direto.  
+
+O cadastro e login são feitos por uma janela pop-up que abre em cima do próprio site, ou seja, não precisa de uma página a parte que faria o carregamento demorar mais  
+
+
 
 
 
