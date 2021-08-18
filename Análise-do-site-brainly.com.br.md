@@ -1,4 +1,4 @@
-# Descrição do website
+# 3 - Descrição do website
 
 
 ## Visão Geral:
@@ -22,6 +22,16 @@ O site é bem fácil de se usar, tendo um design UX bem eficiente que atende bem
 A interação como descrita no tópico "Visão Geral" é fácil de se entender e a navegação, por consequência, fica bem fácil também, todos os botões no site são diretos quanto a seu conteúdo e encaminham o usuário ao caminho desejado sem rodeios. Por conta das informações condensadas o layout do site fica bem espaçado e com pouca poluição visual.
 
 ## Lista de Features:
+
+O site possui um sistema de interação entre especialistas em uma área e estudantes com dúvidas nessa mesma área, no caso as pessoas com dúvidas mandam as perguntas e qualquer pessoa que tenha conhecimento e pode ajudar essa pessoa se voluntaria a tirar essa dúvida por meio da resposta na postagem em que a dúvida é apresentada, esclarecendo o assunto para o estudante, ganha-se pontos de recompensa que podem ser usados para dar um "boost" nas perguntas de quem respondeu anteriormente e ganhou as recompensas, para que a sua pergunta alcance mais pessoas. Porém todo esse sistema possui limitações para quem é assinante gratuito.
+
+Para contornar as limitações da assinatura gratuita, é oferecido um plano chamado "Brainly Plus" que garante acesso ilimitado a perguntas e respostas, incluindo respostas verificadas por especialistas, respostas mais rápidas às suas perguntas, além de retirar a interrupção de anúncios. 
+
+## Aplicações e benefícios:
+
+Com a utilização do brainly, qualquer pessoa pode ter sua dúvida em certa área respondida por um especialista, além de poder ajudar também outras pessoas que possuam dúvidas. 
+
+## Área/nicho:
 
 
 
