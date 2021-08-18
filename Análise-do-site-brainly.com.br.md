@@ -11,7 +11,9 @@ A interação é bem fácil de se entender, com o site tentando manter as inform
 
 ![](https://imgur.com/piDR48i.png)
 
-O cadastro e login são feitos por uma janela pop-up que abre em cima do próprio site, ou seja, não precisa de uma página a parte que faria o carregamento demorar mais  
+O cadastro e login são feitos por uma janela pop-up que abre em cima do próprio site, ou seja, não precisa de uma página a parte, muito provavelmente por conta do uso de linguagens dinâmicas como Javascript.
+
+![](https://imgur.com/undefined.png)
 
 
 
