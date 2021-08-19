@@ -91,9 +91,9 @@ A área explorada pelo brainly é a de educação em geral, qualquer pessoa que 
 
 # 4 - Arquitetura
 
-Usando o site https://registro.br/tecnologia/ferramentas/whois/, que fica no site da NicBR, podemos descobrir que o server usado pelo site do brainly é o  Cloudflare, empresa dos EUA que fornece uma rede de distribuição de conteúdo, serviços de segurança da Internet e serviços de servidor de nome de domínio distribuído. 
+Usando o site https://registro.br/tecnologia/ferramentas/whois/, que fica no site da NicBR, podemos descobrir que o server usado pelo site do brainly é o  Cloudflare, empresa dos EUA que fornece uma rede de distribuição de conteúdo, serviços de segurança da Internet e serviços de servidor de nome de domínio distribuído.
 
-![](https://images.ctfassets.net/slt3lc6tev37/4dU0nSnEmP03K11rxZ3RZP/d78556ca0d6e602a3c5e7b7420f99583/hc-import-what_is_cloudflare_v7.png)
+![](https://imgur.com/tNyFC3i.png)
 
 A linguagem predominante da página, vista na fonte da página de exibição (view-source:https://brainly.com.br/), é o javascript, usando a biblioteca jQuery e Ajax.
 
