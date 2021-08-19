@@ -1,14 +1,35 @@
+Alunos: Robson Monteiro de Oliveira, Pedro Henrique Villas Boas Portella.
+
+
+
+
 # 1 - Descrição do Website
+
+## Endereço do projeto
+
+https://brainly.com.br/
+
+## Tema/área/objetivo do website/serviço de Internet
 
   O site é focado em um ambiente didático com a função de ajudar os alunos do ensino médio, trazendo um design bem simples e fácil de navegar.
 Na parte inicial já do site tem uma aba de "Qual a sua pergunta?", onde já pode ser pesquisado direto ou caso queira pesquisar perguntas
 sobre determinadas matérias também é possível, já que na mesma aba principal tem várias matérias que após selecionar uma, abre uma gama 
 de perguntas e respostas.
 
+## Descrição em alto nível dos modelos de interação com o usuário
+
  O principal objetivo do site é tirar duvidas de questões do ensino médio, ensino fundamental 1 e 2, mas não anula que tenha questões de ensino superior mesmo que esse não seja o foco do próprio. A função de respostas infelizmente não pode ser acessado pelos free users, já que o site conta com uma assinatura premium. Mas existe um jeito de ver as respostas de jeito grátis apenas desativando o javascript da aba e o "borrão" da resposta desaparece.
 
 
 # 2 - Metodologia de análise
+
+Cronograma de execução das atividades:
+
+Robson Monteiro de Oliveira: metodologia de analises: metodologia de registro das análises, descrição do website, arquitetura.
+
+Pedro Henrique Villas Boas Portella: descrição do website, comentarios, metodologia de analise: cronograma de execução.
+
+Execução feita no dia 16/08/2021 as 15hrs e foi terminada no dia 18/08/2021 as 17:12 hrs.
 
 ## Metodologia de registro das análises: 
 
