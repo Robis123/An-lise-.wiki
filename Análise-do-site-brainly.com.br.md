@@ -10,6 +10,12 @@ de perguntas e respostas.
 
 # 2 - Metodologia de análise
 
+## Metodologia de registro das análises: 
+
+### Como o tópico de visão geral foi analisado:
+
+Foi analisado como se o usuário fosse um total leigo em websites, analisando como o design user experience mantém o site fácil e entendível o suficiente para um leigo entrar e sair satisfeito. Foram analisados a página inicial, o fórum de perguntas e respostas e a seção de cadastro e login, apesar do site não fugir muito da premissa e não ter muita importância nele fora o fórum de perguntas e respostas.
+
 
 
 # 3 - Descrição do website
