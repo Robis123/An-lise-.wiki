@@ -32,7 +32,7 @@ O cadastro e login são feitos por uma janela pop-up que abre em cima do própri
 
 O site é bem fácil de se usar, tendo um design UX bem eficiente que atende bem os leigos em informática e websites, visto que o site conta com textos dinâmicos, uma boa formatação e explicações passo a passo na página inicial. A maioria das informações presentes no site são objetivas e de fácil entendimento.
 
-A interação como descrita no tópico "Visão Geral" é fácil de se entender e a navegação, por consequência, fica bem fácil também, todos os botões no site são diretos quanto a seu conteúdo e encaminham o usuário ao caminho desejado sem rodeios. Por conta das informações condensadas o layout do site fica bem espaçado e com pouca poluição visual.
+A interação, como descrita no tópico "Visão Geral", é fácil de se entender e a navegação, por consequência, fica bem fácil também, todos os botões no site são diretos quanto a seu conteúdo e encaminham o usuário ao caminho desejado sem rodeios. Por conta das informações condensadas o layout do site fica bem espaçado e com pouca poluição visual.
 
 ## Lista de Features:
 
