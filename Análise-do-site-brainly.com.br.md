@@ -97,6 +97,11 @@ Usando o site https://registro.br/tecnologia/ferramentas/whois/, que fica no sit
 
 A linguagem predominante da página, vista na fonte da página de exibição (view-source:https://brainly.com.br/), é o javascript, usando a biblioteca jQuery e Ajax.
 
+![](https://imgur.com/uVzafll.png)
+Fonte: view-source:https://brainly.com.br/question/add?entry=1613
+
+Nessa imagem podemos ver uma pequena parte do código Ajax do site.
+
 # 5 - Comentários
 
 ## Comentário - Robson
