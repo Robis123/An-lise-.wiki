@@ -8,6 +8,7 @@ de perguntas e respostas.
  O principal objetivo do site é tirar duvidas de questões do ensino médio, ensino fundamental 1 e 2, mas não anula que tenha questões de ensino superior mesmo que esse não seja o foco do próprio. A função de respostas infelizmente não pode ser acessado pelos free users, já que o site conta com uma assinatura premium. Mas existe um jeito de ver as respostas de jeito grátis apenas desativando o javascript da aba e o "borrão" da resposta desaparece.
 
 
+# 2 - Metodologia de análise
 
 
 
@@ -54,7 +55,11 @@ Usando o site https://registro.br/tecnologia/ferramentas/whois/, que fica no sit
 
 ![](https://images.ctfassets.net/slt3lc6tev37/4dU0nSnEmP03K11rxZ3RZP/d78556ca0d6e602a3c5e7b7420f99583/hc-import-what_is_cloudflare_v7.png)
 
-Além 
+A linguagem predominante da página, vista na fonte da página de exibição (view-source:https://brainly.com.br/), é o javascript, usando a biblioteca jQuery e Ajax.
+
+# 5 - Comentários
+
+Com tudo descrito acima nos outros tópicos, é visível o quanto que o site brainly.com.br é um bom website, seja no objetivo do site ou na construção web dele, obviamente nem tudo são flores, o site conta com alguns exploits possíveis para que se burle a limitação da assinatura free disponível a todos, para que não seja necessário pagar o brainly plus, o que prejudicando a empresa que trabalha tanto para manter o site, porém a equipe do brainly já deve ter noção disso, por conta desses bugs serem compartilhados em grandes plataformas de redes sociais, por exemplo, e podem estar trabalhando para conserta-los.
 
 
 
