@@ -78,9 +78,16 @@ A linguagem predominante da página, vista na fonte da página de exibição (vi
 
 # 5 - Comentários
 
+## Comentário - Robson
+
 Com tudo descrito acima nos outros tópicos, é visível o quanto que o site brainly.com.br é um bom website, seja no objetivo do site ou na construção web dele, obviamente nem tudo são flores, o site conta com alguns exploits possíveis para que se burle a limitação da assinatura free disponível a todos, para que não seja necessário pagar o brainly plus, o que prejudicando a empresa que trabalha tanto para manter o site, porém a equipe do brainly já deve ter noção disso, por conta desses bugs serem compartilhados em grandes plataformas de redes sociais, por exemplo, e podem estar trabalhando para conserta-los.
 
+## Comentário - Pedro Henrique
 
+Na função login do site, caso esteja muito tempo sem acessar, eles pedem para que haja uma redefinição de senha no qual me decepcionou muito.
+Após fazer o requerimento da mudança de senha, ela não chegou instantaneamente e nem em uma hora, o requerimento foi feito a tarde e só foi 
+entregue as 20:37. Não que entrar sem uma conta atrapalhe a experiência do usuário no site, já que não é obrigatório ter uma conta para usar 
+as features que existem nela, mas sim, é algo a ser observado e resolvido.
 
 
 
