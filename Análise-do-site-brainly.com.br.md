@@ -14,8 +14,19 @@ de perguntas e respostas.
 
 ### Como o tópico de visão geral foi analisado:
 
-Foi analisado como se o usuário fosse um total leigo em websites, analisando como o design user experience mantém o site fácil e entendível o suficiente para um leigo entrar e sair satisfeito. Foram analisados a página inicial, o fórum de perguntas e respostas e a seção de cadastro e login, apesar do site não fugir muito da premissa e não ter muita importância nele fora o fórum de perguntas e respostas.
+Foi analisado como se o usuário fosse um total leigo em websites, analisando como o design user-experience mantém o site fácil e entendível o suficiente para um leigo entrar e sair satisfeito. Foram analisados a página inicial, o fórum de perguntas e respostas e a seção de cadastro e login, apesar do site não fugir muito da premissa e não ter muita importância nele fora o fórum de perguntas e respostas.
 
+### Como o tópico de facilidade de uso foi analisado:
+
+Nesse quesito tentamos analisar mais o quesito de navegação em si entre as páginas, passando em cada página HTML e vendo como as funcionalidades respondem ao usuário.
+
+### Como o tópico de lista de features foi analisado:
+
+Nesse tópico foi analisado as features presentes no site. Obviamente que um site como o brainly.com.br já é bem objetivo quanto sua feature principal, que é o fórum de perguntas e respostas, porém além disso também possui outras features interessantes como soluções de livros didáticos, cadastro e login e o brainly plus, tudo isso foi descrito e explicado no tópico.
+
+### Como o tópico de aplicações e benefícios, assim como área/nicho foram analisados:
+
+Esses dois tópicos são bem fáceis de se analisar no caso do site brainly, pois o ponto do site é bem direto e seu nicho também, sendo o ponto do site a criação de um fórum de perguntas e respostas e seu nicho a sociedade acadêmica no geral, isso é explicado e proposto logo na pagina inicial.
 
 
 # 3 - Descrição do website
@@ -41,9 +52,11 @@ O site é bem fácil de se usar, tendo um design UX bem eficiente que atende bem
 
 A interação, como descrita no tópico "Visão Geral", é fácil de se entender e a navegação, por consequência, fica bem fácil também, todos os botões no site são diretos quanto a seu conteúdo e encaminham o usuário ao caminho desejado sem rodeios. Por conta das informações condensadas o layout do site fica bem espaçado e com pouca poluição visual.
 
-## Lista de Features:
+## Lista de features:
 
 O site possui um sistema de interação entre especialistas em uma área e estudantes com dúvidas nessa mesma área, no caso as pessoas com dúvidas mandam as perguntas e qualquer pessoa que tenha conhecimento e pode ajudar essa pessoa se voluntaria a tirar essa dúvida por meio da resposta na postagem em que a dúvida é apresentada, esclarecendo o assunto para o estudante, ganha-se pontos de recompensa que podem ser usados para dar um "boost" nas perguntas de quem respondeu anteriormente e ganhou as recompensas, para que a sua pergunta alcance mais pessoas. Porém todo esse sistema possui limitações para quem é assinante gratuito.
+
+Também há as soluções de livros didáticos que é um adição recente ao site, que permite ao aluno interessado ver as soluções de exercícios de seu livro didático atual.
 
 Para contornar as limitações da assinatura gratuita, é oferecido um plano chamado "Brainly Plus" que garante acesso ilimitado a perguntas e respostas, incluindo respostas verificadas por especialistas, respostas mais rápidas às suas perguntas, além de retirar a interrupção de anúncios. 
 
